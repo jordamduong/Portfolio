@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Duong Bao Lam | Finance &amp; Quantitative Analysis ePortfolio</title>
+<meta name="description" content="ePortfolio of Duong Bao Lam, final-year Bachelor of Business (Finance) student at RMIT University Vietnam, targeting Business Analyst and Investment Analyst roles on a path to quantitative research.">
+<style>
+:root{
+  --ink:#0f1b2d; --ink-2:#2b3a50; --muted:#5d6b7e; --line:#dfe3e8;
+  --paper:#f7f6f2; --card:#ffffff; --accent:#1d6f57; --accent-soft:#e3f0eb;
+  --gold:#a8792a; --gold-soft:#f6eedf; --warn:#9a4b2f;
+  --serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+  --sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  --radius:10px; --max:1080px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;font-family:var(--sans);color:var(--ink);background:var(--paper);line-height:1.6;font-size:17px;-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-underline-offset:3px}
+a:hover{color:var(--ink)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 22px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:#fff;padding:8px 14px;border-radius:6px;z-index:100}
+.skip:focus{left:12px}
+
+/* nav */
+header.nav{position:sticky;top:0;z-index:50;background:rgba(247,246,242,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:62px;gap:16px}
+.brand{font-family:var(--serif);font-weight:700;font-size:1.15rem;color:var(--ink);text-decoration:none;letter-spacing:.2px;white-space:nowrap}
+.brand span{color:var(--accent)}
+.nav ul{list-style:none;display:flex;gap:4px;margin:0;padding:0}
+.nav ul a{display:block;padding:8px 11px;border-radius:6px;color:var(--ink-2);text-decoration:none;font-size:.93rem}
+.nav ul a:hover{background:var(--accent-soft);color:var(--accent)}
+.menu-btn{display:none;background:none;border:1px solid var(--line);border-radius:6px;padding:7px 11px;font:inherit;font-size:.9rem;color:var(--ink);cursor:pointer}
+@media (max-width:900px){
+  .menu-btn{display:block}
+  .nav ul{display:none;position:absolute;top:62px;left:0;right:0;flex-direction:column;background:var(--paper);border-bottom:1px solid var(--line);padding:8px 16px 14px}
+  .nav ul.open{display:flex}
+  .nav ul a{padding:11px 8px;font-size:1rem}
+}
+
+/* hero */
+.hero{padding:76px 0 60px;border-bottom:1px solid var(--line);background:linear-gradient(180deg,#fff 0%,var(--paper) 100%)}
+.hero-grid{display:grid;grid-template-columns:1.6fr 1fr;gap:48px;align-items:center}
+.eyebrow{font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);font-weight:600;margin:0 0 14px}
+h1{font-family:var(--serif);font-size:clamp(2.3rem,5vw,3.5rem);line-height:1.08;margin:0 0 18px;letter-spacing:-.5px}
+.headline{font-size:1.2rem;color:var(--ink-2);margin:0 0 26px;max-width:36ch}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;padding:11px 20px;border-radius:8px;text-decoration:none;font-weight:600;font-size:.95rem;border:1.5px solid var(--ink)}
+.btn.primary{background:var(--ink);color:#fff}
+.btn.primary:hover{background:var(--accent);border-color:var(--accent);color:#fff}
+.btn.ghost{color:var(--ink)}
+.btn.ghost:hover{background:var(--ink);color:#fff}
+.path{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px 22px 8px}
+.path h2{font-family:var(--sans);font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:0 0 14px}
+.path ol{list-style:none;margin:0;padding:0;position:relative}
+.path li{position:relative;padding:0 0 18px 26px}
+.path li::before{content:"";position:absolute;left:5px;top:8px;width:9px;height:9px;border-radius:50%;background:var(--accent)}
+.path li::after{content:"";position:absolute;left:9px;top:20px;bottom:0;width:1px;background:var(--line)}
+.path li:last-child::after{display:none}
+.path li.far::before{background:var(--gold)}
+.path strong{display:block;font-size:.98rem}
+.path small{color:var(--muted);font-size:.86rem}
+
+/* sections */
+section{padding:72px 0;border-bottom:1px solid var(--line)}
+section:nth-of-type(even){background:#fbfaf7}
+.sec-head{max-width:720px;margin-bottom:36px}
+.sec-head .num{font-family:var(--serif);color:var(--gold);font-size:.95rem;font-weight:700}
+h2{font-family:var(--serif);font-size:clamp(1.7rem,3.2vw,2.2rem);line-height:1.2;margin:4px 0 12px;letter-spacing:-.2px}
+.lede{color:var(--ink-2);font-size:1.06rem;margin:0}
+h3{font-size:1.12rem;margin:0 0 6px;line-height:1.35}
+p{margin:0 0 14px}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:1.5fr 1fr;gap:40px}
+.facts{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px 22px}
+.facts dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:10px 16px;font-size:.95rem}
+.facts dt{color:var(--muted)}
+.facts dd{margin:0;font-weight:500}
+.strengths{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px;padding:0;list-style:none}
+.strengths li{background:var(--accent-soft);color:var(--accent);border-radius:999px;padding:5px 12px;font-size:.86rem;font-weight:600}
+
+/* artefacts */
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 26px}
+.filters button{font:inherit;font-size:.88rem;padding:7px 14px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink-2);cursor:pointer}
+.filters button[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.art-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.art{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px;display:flex;flex-direction:column}
+.art.hidden{display:none}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
+.tag{font-size:.74rem;font-weight:600;letter-spacing:.04em;text-transform:uppercase;padding:3px 9px;border-radius:4px;background:#eef1f5;color:var(--ink-2)}
+.tag.cap{background:var(--gold-soft);color:var(--gold)}
+.meta{font-size:.86rem;color:var(--muted);margin:0 0 14px;line-height:1.5}
+.meta b{color:var(--ink-2);font-weight:600}
+.art p{font-size:.96rem}
+.why{margin-top:auto;border-top:1px dashed var(--line);padding-top:14px;font-size:.93rem;color:var(--ink-2)}
+.why strong{color:var(--accent)}
+figure{margin:6px 0 16px}
+figcaption{font-size:.8rem;color:var(--muted);margin-top:6px}
+svg text{font-family:var(--sans)}
+
+/* capabilities */
+.cap-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.capc{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px;position:relative}
+.capc h3{margin-top:4px}
+.capc p{font-size:.92rem;color:var(--ink-2)}
+.badge{display:inline-block;margin-bottom:8px;font-size:.7rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em;padding:3px 8px;border-radius:4px}
+.badge.dom{background:var(--accent);color:#fff}
+.badge.sub{background:var(--warn);color:#fff}
+.capc.dom{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent)}
+.capc.sub{border-color:var(--warn);box-shadow:0 0 0 1px var(--warn)}
+.meter{height:6px;border-radius:3px;background:#edf0f3;margin:10px 0 12px;overflow:hidden}
+.meter i{display:block;height:100%;background:var(--accent)}
+.capc.sub .meter i{background:var(--warn)}
+.note{margin-top:26px;background:var(--card);border-left:4px solid var(--gold);padding:16px 20px;border-radius:0 var(--radius) var(--radius) 0;font-size:.95rem;color:var(--ink-2)}
+
+/* timeline */
+.tl{position:relative;margin:0;padding:0;list-style:none}
+.tl::before{content:"";position:absolute;left:150px;top:6px;bottom:6px;width:2px;background:var(--line)}
+.tl>li{display:grid;grid-template-columns:150px 1fr;gap:30px;padding-bottom:30px;position:relative}
+.tl>li::before{content:"";position:absolute;left:145px;top:7px;width:12px;height:12px;border-radius:50%;background:var(--card);border:2px solid var(--accent)}
+.tl .when{font-size:.88rem;color:var(--muted);text-align:right;padding-right:6px;line-height:1.4}
+.tl .when b{display:block;color:var(--ink-2)}
+.tl .what{padding-left:8px}
+.tl .what p,.tl .what li{font-size:.95rem}
+.tl .what ul{margin:6px 0 8px;padding-left:18px}
+.tl .what .why{border:0;padding:0;margin-top:6px}
+
+/* edu */
+.two{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px 24px}
+.box ul{margin:8px 0 0;padding-left:18px}
+.box li{margin-bottom:6px;font-size:.95rem}
+.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.chips{display:flex;flex-wrap:wrap;gap:7px;margin:10px 0 0;padding:0;list-style:none}
+.chips li{border:1px solid var(--line);background:var(--paper);border-radius:6px;padding:4px 10px;font-size:.87rem}
+
+/* roadmap */
+.road{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;counter-reset:r}
+.stage{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--accent);border-radius:var(--radius);padding:20px}
+.stage.mid{border-top-color:var(--ink-2)}
+.stage.far{border-top-color:var(--gold)}
+.stage .when{font-size:.8rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.stage ul{margin:10px 0 0;padding-left:18px}
+.stage li{font-size:.93rem;margin-bottom:7px}
+
+/* contact */
+.contact{text-align:center}
+.contact .lede{margin:0 auto 26px;max-width:56ch}
+.contact .btns{justify-content:center}
+footer{padding:28px 0 40px;font-size:.84rem;color:var(--muted)}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+
+@media (max-width:900px){
+  .hero-grid,.about-grid,.two{grid-template-columns:1fr}
+  .art-grid{grid-template-columns:1fr}
+  .cap-grid,.skills,.road{grid-template-columns:1fr 1fr}
+  .hero{padding:52px 0 44px}
+  section{padding:56px 0}
+}
+@media (max-width:600px){
+  body{font-size:16px}
+  .cap-grid,.skills,.road{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr 1fr 1fr}
+  .tl::before{left:6px}
+  .tl>li{grid-template-columns:1fr;gap:4px;padding-left:28px}
+  .tl>li::before{left:1px}
+  .tl .when{text-align:left;padding:0}
+  .tl .when b{display:inline;margin-right:6px}
+  .tl .what{padding-left:0}
+  .art{padding:20px}
+}
+@media print{
+  header.nav,.filters,.menu-btn{display:none}
+  section{padding:28px 0;break-inside:avoid-page}
+  .art.hidden{display:flex}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top">Duong Bao Lam<span>.</span></a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="navlist">Menu</button>
+    <nav aria-label="Main">
+      <ul id="navlist">
+        <li><a href="#about">About</a></li>
+        <li><a href="#work">Projects</a></li>
+        <li><a href="#capabilities">Capabilities</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#growth">Growth Plan</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<!-- HERO -->
+<div class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <h1>Duong Bao Lam</h1>
+      <p class="headline">Finance graduate who turns market and business data into forecasts, models and decisions, seeking a Business Analyst or Investment Analyst role.</p>
+      <div class="btns">
+        <a class="btn primary" href="#work">View projects</a>
+        <a class="btn ghost" href="https://www.linkedin.com/in/lam-duong-074119412" target="_blank" rel="noopener">LinkedIn profile</a>
+      </div>
+    </div>
+    <aside class="path" aria-label="Career direction">
+      <h2>Career direction</h2>
+      <ol>
+        <li><strong>Now: final semester</strong><small>Coursework ends 23 January 2027; graduation April 2027</small></li>
+        <li><strong>Next: Business / Investment Analyst</strong><small>Entry-level analyst role, open to any sector</small></li>
+        <li class="far"><strong>Long-term: Quantitative Researcher</strong><small>Global investment bank (e.g. Goldman Sachs, J.P. Morgan)</small></li>
+      </ol>
+    </aside>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section id="about" aria-labelledby="about-h">
+  <div class="wrap">
+    <div class="sec-head"><span class="num">01</span><h2 id="about-h">About me</h2></div>
+    <div class="about-grid">
+      <div>
+        <p>I am a final-year Finance student at RMIT University Vietnam who came to analytics through operations. Before university, I managed a two-location bistro and supervised a high-volume fast-food store in Winnipeg, Canada, where I first learned that daily sales figures, staffing and inventory are decisions in disguise.</p>
+        <p>At RMIT, I added the formal tools: bond valuation and portfolio immunisation, regression and machine learning in R, and time-series forecasting validated on unseen data. Outside class, I build my own systems: an algorithmic trading bot that runs mean-reversion, statistical arbitrage and momentum strategies, and a financial dashboard in which a few inputs drive every calculation and chart.</p>
+        <p>Most recently, as a Securities Consulting Intern at SSI Securities Corporation, I applied this knowledge with real clients, explaining market drivers and company risks in plain language.</p>
+        <p>My goal is to start as a Business or Investment Analyst and grow into quantitative research, where rigorous models and clear judgement meet.</p>
+      </div>
+      <div class="facts">
+        <dl>
+          <dt>Degree</dt><dd>Bachelor of Business, Finance major</dd>
+          <dt>Studied</dt><dd>Feb 2024 – Jan 2027</dd>
+          <dt>Graduation</dt><dd>5 April 2027 (planned)</dd>
+          <dt>Based in</dt><dd>Hanoi, Vietnam</dd>
+          <dt>Languages</dt><dd>Vietnamese (native), English (IELTS 7.5)</dd>
+          <dt>Tools</dt><dd>R, Python, MySQL, Excel, Tableau</dd>
+        </dl>
+        <ul class="strengths" aria-label="Character strengths">
+          <li>Analytical</li><li>Persistent</li><li>Self-directed learner</li><li>Calm under pressure</li><li>Team leader</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ARTEFACTS -->
+<section id="work" aria-labelledby="work-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="num">02</span>
+      <h2 id="work-h">Projects and Artefacts</h2>
+    </div>
+
+    <div class="filters" role="group" aria-label="Filter projects">
+      <button type="button" data-f="all" aria-pressed="true">All</button>
+      <button type="button" data-f="finance" aria-pressed="false">Finance &amp; investment</button>
+      <button type="button" data-f="data" aria-pressed="false">Data &amp; forecasting</button>
+      <button type="button" data-f="personal" aria-pressed="false">Independent projects</button>
+    </div>
+
+    <div class="art-grid">
+
+      <!-- 1 BAFI -->
+      <article class="art" data-cat="finance">
+        <div class="tags"><span class="tag">Course artefact</span><span class="tag">Group of 4</span><span class="tag cap">#Expert</span><span class="tag cap">#Connected</span></div>
+        <h3>Group Trading Simulation: Bond Duration, Immunisation &amp; Yield-Curve Forecast</h3>
+        <p class="meta"><b>Author:</b> Duong Bao Lam and team<br><b>Date:</b> 23 May 2025<br><b>Course:</b> BAFI3273/3274 Money and Debt Markets<br><b>Result:</b> 76.91/100 (Distinction)</p>
+        <p>We compared Australian and Singaporean government bonds using Macaulay and modified duration and convexity. We then built two laddered cash-flow-matching portfolios in a live in-class trading session and forecast the US Treasury yield curve from inflation, labour-market and fiscal indicators.</p>
+        <p class="why"><strong>Why it matters:</strong> This was my first experience of pricing real instruments under time pressure. Choosing bonds by cost per unit of cash flow rather than headline price taught me to design a decision rule first and test it objectively, the same discipline an investment analyst applies.</p>
+      </article>
+
+      <!-- 2 ISYS -->
+      <article class="art" data-cat="data">
+        <div class="tags"><span class="tag">Course artefact</span><span class="tag">Group report</span><span class="tag cap">#Digitally Adept</span><span class="tag cap">#Critically Engaged</span></div>
+        <h3>Visualisations and Predictive Analytics Report: What Drives Exam Performance?</h3>
+        <p class="meta"><b>Author:</b> Duong Bao Lam and team (HAN_G01_Team01)<br><b>Date:</b> 21 December 2025<br><b>Course:</b> ISYS3447 Introduction to Business Analytics<br><b>Result:</b> 73/100 (Distinction)</p>
+        <p>We tested whether the missing data were random (Little's MCAR test), imputed values by variable type, removed outliers using the IQR rule, and selected predictors through correlation, ANOVA and the literature. We then simplified the model to reduce overlap between variables before evaluating it on unseen data.</p>
+        <p class="why"><strong>Why it matters:</strong> This is the full business-analytics workflow a BA role requires: clean, explore, visualise, model, then recommend. It also showed me that a simpler model which non-specialists can explain is often worth more than a marginally higher R².</p>
+      </article>
+
+      <!-- 3 ECON group -->
+      <article class="art" data-cat="data">
+        <div class="tags"><span class="tag">Course artefact</span><span class="tag">Group of 5</span><span class="tag cap">#Expert</span><span class="tag cap">#Critically Engaged</span></div>
+        <h3>Forecasting and Determining Influencing Factors: TSR20 Rubber Prices for Da Nang Rubber JSC</h3>
+        <p class="meta"><b>Author:</b> Duong Bao Lam and team (HN_TUT01_TEAM_03)<br><b>My contribution:</b> Section 4<br><b>Date:</b> 21 August 2026<br><b>Course:</b> ECON1267/1331 Forecasting and Quantitative Analysis<br><b>Result:</b> 72.5/100 (Distinction)</p>
+        <p>Acting as procurement advisers to a tyre maker whose costs are driven mainly by raw materials, we forecast TSR20 rubber prices for the year ahead. Our recommendation was a staggered purchasing plan, sized to how wide the prediction interval was at each horizon.</p>
+        <p class="why"><strong>Why it matters:</strong> The trend-and-season model lost to even the naïve benchmarks until we added a lag term. Together with the prediction intervals, this turned a statistics exercise into a hedging decision, which is exactly how analysts add value.</p>
+      </article>
+
+      <!-- 4 ECON individual -->
+      <article class="art" data-cat="data">
+        <div class="tags"><span class="tag">Course artefact</span><span class="tag">Individual</span><span class="tag cap">#Critically Engaged</span><span class="tag cap">#Adaptive</span></div>
+        <h3>Forecasting Project: Vietnam's Fishery Exports with a Moving-Tet Dynamic Regression</h3>
+        <p class="meta"><b>Author:</b> Duong Bao Lam<br><b>Date:</b> 16 September 2026<br><b>Course:</b> ECON1267/1331 Forecasting and Quantitative Analysis<br><b>Result:</b> 75.5/100 (Distinction)</p>
+        <p>Using monthly export data, I stabilised the variance with a Box-Cox transformation, confirmed stationarity with KPSS and ADF tests, and built a calendar regressor for the Lunar New Year, which moves between January and February. The final forecast supports export-capacity planning for the seafood exporters' association, VASEP.</p>
+        <p class="why"><strong>Why it matters:</strong> This is my strongest individual piece of evidence and the clearest record of a changed mindset: I stopped trusting in-sample fit and let out-of-sample testing decide. Quantitative research is built on exactly that habit.</p>
+      </article>
+
+      <!-- 5 Trading bot -->
+      <article class="art" data-cat="personal finance">
+        <div class="tags"><span class="tag">Independent project</span><span class="tag">Ongoing</span><span class="tag cap">#Digitally Adept</span><span class="tag cap">#Expert</span></div>
+        <h3>ALGER Trading Bot: Automated Multi-Strategy Crypto Trading</h3>
+        <p class="meta"><b>Author:</b> Duong Bao Lam<br><b>Date:</b> April 2026 – present<br><b>Tools:</b> Python, Binance API, historical market data</p>
+        <p>I built automated data retrieval with session management, cleaned and transformed the data, and implemented mean-reversion, statistical-arbitrage and momentum strategies. Each strategy is backtested on historical data and its parameters are refined on risk-adjusted returns before it is deployed.</p>
+        <p class="why"><strong>Why it matters:</strong> This is my closest step towards quantitative research: forming a hypothesis, coding it, backtesting it and judging it on risk rather than raw profit. It is still in development, and my next milestone is a written research note on out-of-sample performance (see the Growth Plan).</p>
+      </article>
+
+      <!-- 6 Dashboard -->
+      <article class="art" data-cat="personal finance">
+        <div class="tags"><span class="tag">Independent project</span><span class="tag">Ongoing</span><span class="tag cap">#Expert</span><span class="tag cap">#Digitally Adept</span></div>
+        <h3>ALGER Financial Dashboard: Input-Driven Valuation and Corporate Finance Models</h3>
+        <p class="meta"><b>Author:</b> Duong Bao Lam<br><b>Date:</b> October 2026 – present<br><b>Tools:</b> Excel, financial modelling</p>
+        <p>The dashboard has one input layer that drives every calculation and visual. It covers investment models (instrument valuation, portfolio and risk management, derivatives) and corporate-finance models (valuation, budgeting, forecasting, financing and performance analysis).</p>
+        <p class="why"><strong>Why it matters:</strong> Investment and business analysts are judged on models that others can audit and reuse. Building one integrated tool forces clean structure, and it joins my Corporate Finance and Accounting Data Analytics coursework into one practical artefact.</p>
+      </article>
+
+      <!-- 7 Funded trader -->
+      <article class="art" data-cat="personal finance">
+        <div class="tags"><span class="tag">Certification</span><span class="tag cap">#Expert</span><span class="tag cap">#Adaptive</span></div>
+        <h3>Funded Trader Certification</h3>
+        <p class="meta"><b>Issuer:</b> The Trading Pit<br><b>Holder:</b> Duong Bao Lam<br><b>Type:</b> Proprietary-trading evaluation</p>
+        <p>I was certified as a funded trader after passing an evaluation that required consistent profitability within strict drawdown and risk-management limits.</p>
+        <p class="why"><strong>Why it matters:</strong> This is external, rule-based proof that I can manage risk with discipline, not only describe it. Position sizing and loss limits are the same controls an investment desk enforces.</p>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- CAPABILITIES -->
+<section id="capabilities" aria-labelledby="cap-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="num">03</span>
+      <h2 id="cap-h">Graduate Capabilities</h2>
+    </div>
+    <div class="cap-grid">
+      <div class="capc dom">
+        <span class="badge dom">Dominant</span>
+        <h3>Critically Engaged</h3>
+        <div class="meter" aria-hidden="true"><i style="width:90%"></i></div>
+        <p>I question my own assumptions and let evidence decide, judging my analysis on how it performs on new data rather than on what I expected to work.</p>
+      </div>
+      <div class="capc">
+        <h3>Digitally Adept</h3>
+        <div class="meter" aria-hidden="true"><i style="width:85%"></i></div>
+        <p>I use programming, spreadsheets and AI tools to automate data work and analysis, and I check every output myself before I rely on it.</p>
+      </div>
+      <div class="capc">
+        <h3>Expert</h3>
+        <div class="meter" aria-hidden="true"><i style="width:75%"></i></div>
+        <p>I apply finance theory and quantitative methods to real data, and I keep learning beyond the syllabus.</p>
+      </div>
+      <div class="capc">
+        <h3>Adaptive</h3>
+        <div class="meter" aria-hidden="true"><i style="width:75%"></i></div>
+        <p>I moved from hospitality management in Canada to finance study in Vietnam, and I use reflection to turn each setback into a transferable skill.</p>
+      </div>
+      <div class="capc">
+        <h3>Ethical Global Citizen</h3>
+        <div class="meter" aria-hidden="true"><i style="width:65%"></i></div>
+        <p>I have led diverse teams, given clients balanced advice, and I protect data and other people's privacy in my public work.</p>
+      </div>
+      <div class="capc sub">
+        <span class="badge sub">Developing</span>
+        <h3>Connected</h3>
+        <div class="meter" aria-hidden="true"><i style="width:45%"></i></div>
+        <p>More networking actions is being conducted following the Growth Plan.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience" aria-labelledby="exp-h">
+  <div class="wrap">
+    <div class="sec-head"><span class="num">04</span><h2 id="exp-h">Work Experience and Leadership</h2></div>
+    <ol class="tl">
+      <li>
+        <div class="when"><b>Aug – Nov 2026</b>Hanoi, Vietnam</div>
+        <div class="what">
+          <h3>Securities Consulting Intern, SSI Securities Corporation</h3>
+          <ul>
+            <li>Processed account-opening applications and client documentation, checking completeness and accuracy before approval.</li>
+            <li>Advised clients on equity investments using market news, key drivers and analysis of company financials and risks.</li>
+          </ul>
+          <p class="why"><strong>Why it matters:</strong> This was my first role inside a regulated financial firm. Explaining risk to retail clients taught me that analysis is only useful when it is understood.</p>
+        </div>
+      </li>
+      <li>
+        <div class="when"><b>Aug 2021 – Mar 2023</b>Winnipeg, Canada</div>
+        <div class="what">
+          <h3>Manager, Watt Street Bistro (two locations)</h3>
+          <ul>
+            <li>Monitored daily sales and revenue across two sites and prepared regular financial reports.</li>
+            <li>Led a team of nearly 20 staff: scheduling, task allocation and performance tracking.</li>
+            <li>Negotiated order pricing and deliveries with suppliers and vendors.</li>
+          </ul>
+          <p class="why"><strong>Why it matters:</strong> This is where my interest in finance began. Reading the numbers every day showed me how data drives operating decisions, which led me to study Finance.</p>
+        </div>
+      </li>
+      <li>
+        <div class="when"><b>Feb – Oct 2021</b>Winnipeg, Canada</div>
+        <div class="what">
+          <h3>Supervisor, New York Fries</h3>
+          <ul>
+            <li>Supervised daily operations serving 200–300 customers a day (400+ at peak).</li>
+            <li>Monitored inventory and coordinated deliveries to prevent stock-outs; reallocated staff in real time based on demand.</li>
+          </ul>
+          <p class="why"><strong>Why it matters:</strong> I learned to make fast decisions under pressure with incomplete information, an early and practical form of forecasting.</p>
+        </div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- EDUCATION & SKILLS -->
+<section id="education" aria-labelledby="edu-h">
+  <div class="wrap">
+    <div class="sec-head"><span class="num">05</span><h2 id="edu-h">Education, Certifications and Skills</h2></div>
+    <div class="two">
+      <div class="box">
+        <h3>RMIT University Vietnam, Hanoi</h3>
+        <p class="meta">Bachelor of Business, Finance major · Feb 2024 – Jan 2027 · Graduation April 2027</p>
+        <p><strong>Relevant coursework</strong></p>
+        <ul>
+          <li>Business and finance: Corporate Finance; Money and Debt Markets; Financial Accounting and Statement Analysis; Accounting Data Analytics</li>
+          <li>Data analysis: Introduction to Business Analytics; Big Data and Machine Learning; Forecasting and Quantitative Analysis</li>
+        </ul>
+      </div>
+      <div class="box">
+        <h3>Certifications &amp; language</h3>
+        <ul>
+          <li><strong>Funded Trader</strong>: The Trading Pit</li>
+          <li><strong>IELTS Academic 7.5 overall</strong></li>
+        </ul>
+      </div>
+    </div>
+    <div class="skills" style="margin-top:22px">
+      <div class="box"><h3>Finance &amp; analysis</h3>
+        <ul class="chips"><li>Financial modelling</li><li>Valuation</li><li>Data analysis</li><li>Budgeting &amp; forecasting</li><li>Financial reporting</li><li>Business analysis</li></ul></div>
+      <div class="box"><h3>Data &amp; technical</h3>
+        <ul class="chips"><li>R</li><li>Python</li><li>MySQL</li><li>Excel</li><li>Tableau</li></ul></div>
+      <div class="box"><h3>People &amp; workplace</h3>
+        <ul class="chips"><li>Team leadership</li><li>Client communication</li><li>Supplier negotiation</li><li>Attention to detail</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<!-- GROWTH -->
+<section id="growth" aria-labelledby="gro-h">
+  <div class="wrap">
+    <div class="sec-head"><span class="num">06</span><h2 id="gro-h">Growth plan</h2></div>
+    <div class="road">
+      <div class="stage">
+        <div class="when">Next 3 months · to March 2027</div>
+        <h3>Get job-ready</h3>
+        <ul>
+          <li>Rewrite my CV using the Action × Impact × Result formula and check it with CV360</li>
+          <li>Tailor one CV per role type (BA, Investment Analyst)</li>
+          <li>Practise STAR answers in Interview360 each week</li>
+          <li>Rebuild my LinkedIn profile; send 5 personalised connection requests a week to RMIT alumni in analytics and finance</li>
+        </ul>
+      </div>
+      <div class="stage mid">
+        <div class="when">Year 1 · 2027</div>
+        <h3>Prove it at work</h3>
+        <ul>
+          <li>Secure an entry-level Business or Investment Analyst role</li>
+          <li>Earn a SQL and a Power BI certification</li>
+          <li>Sit CFA Level I</li>
+          <li>Publish a backtest research note from the trading bot on GitHub</li>
+        </ul>
+      </div>
+      <div class="stage far">
+        <div class="when">Years 2–5 · 2028–2031</div>
+        <h3>Move into quant research</h3>
+        <ul>
+          <li>Strengthen mathematics: stochastic calculus, probability and C++</li>
+          <li>Apply for a Master's in Quantitative Finance or Financial Engineering</li>
+          <li>Build mentor relationships with quant professionals</li>
+          <li>Target quantitative research roles at global investment banks</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact" aria-labelledby="con-h">
+  <div class="wrap">
+    <span class="num" style="font-family:var(--serif);color:var(--gold);font-weight:700">07</span>
+    <h2 id="con-h">Let's talk</h2>
+    <p class="lede">I am open to Business Analyst and Investment Analyst opportunities from February 2027, and I am always glad to hear from professionals in quantitative finance.</p>
+    <div class="btns">
+      <a class="btn primary" href="mailto:max.statdng@gmail.com">max.statdng@gmail.com</a>
+      <a class="btn ghost" href="https://www.linkedin.com/in/lam-duong-074119412" target="_blank" rel="noopener">Connect on LinkedIn</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Duong Bao Lam · Hanoi, Vietnam</span>
+    <span>Last updated December 2026 · All charts are my own, recreated from my project results</span>
+  </div>
+</footer>
+
+<script>
+// mobile menu
+const btn=document.querySelector('.menu-btn'), list=document.getElementById('navlist');
+btn.addEventListener('click',()=>{const o=list.classList.toggle('open');btn.setAttribute('aria-expanded',o)});
+list.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{list.classList.remove('open');btn.setAttribute('aria-expanded','false')}));
+// project filters
+const fbtns=document.querySelectorAll('.filters button'), arts=document.querySelectorAll('.art');
+fbtns.forEach(b=>b.addEventListener('click',()=>{
+  fbtns.forEach(x=>x.setAttribute('aria-pressed',x===b));
+  const f=b.dataset.f;
+  arts.forEach(a=>a.classList.toggle('hidden',f!=='all'&&!a.dataset.cat.split(' ').includes(f)));
+}));
+</script>
+</body>
+</html>
